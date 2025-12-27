@@ -1,0 +1,54 @@
+
+============================================================
+VARIANT ANALYSIS REPORT
+chromosome 22
+============================================================
+
+SUMMARY
+────────────────────────────────────────────────────────────
+total variants analyzed: 1000
+genomic region: chr22:10516173-10714745
+span: 198572 base pairs
+
+VARIANT TYPES
+────────────────────────────────────────────────────────────
+snps: 961 (96.1%)
+  - transitions: 576
+  - transversions: 385
+  - ts/tv ratio: 1.50
+
+insertions: 10 (1.0%)
+deletions: 29 (2.9%)
+
+QUALITY CONTROL
+────────────────────────────────────────────────────────────
+variants passing filters: 1000
+pass rate: 100.0%
+
+MOST COMMON ALLELES
+────────────────────────────────────────────────────────────
+reference alleles:
+REF
+G    315
+C    251
+A    209
+T    196
+
+alternate alleles:
+ALT
+A    326
+T    285
+G    193
+C    186
+
+NOTES
+────────────────────────────────────────────────────────────
+- data from 1000 genomes project
+- ts/tv ratio of 1.50 
+  (expected range for whole genome is 2.0-2.1)
+- all variants in this sample passed quality filters
+
+============================================================
+analysis completed: 2025-12-27 22:16:20
+created with assistance from claude (sonnet 4.5)
+============================================================

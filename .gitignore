@@ -1,0 +1,5 @@
+data/chr22.vcf.gz
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
